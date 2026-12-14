@@ -1,8 +1,0 @@
-.git
-.agents
-.project
-.classpath
-.settings
-build/
-test/
-*.log
